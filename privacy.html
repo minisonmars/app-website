@@ -15,7 +15,7 @@
 </header>
 <main>
 <h1>Privacy policy</h1>
-<p class="lead">For Toddler Launcher, Toddler Parent, Toddler Doodle, Toddler Camera and Caravan Leveller. Last updated 30 November 2026.</p>
+<p class="lead">For Toddler Launcher, Toddler Parent, Toddler Doodle, Toddler Camera and Caravan Leveller. Last updated 13 December 2026.</p>
 
 <div class="note">
 <p><strong>The short version.</strong> These apps do not collect, store or share any personal information with the developer or anyone else. There are no accounts, no ads, no analytics and no tracking. Everything you set up and everything your child creates stays on your device. The only network traffic is explained below: checking GitHub for updates, and the direct, encrypted link between Toddler Launcher and the Toddler Parent app on your own network.</p>
@@ -37,7 +37,8 @@
 <p>Toddler Launcher, Toddler Doodle and Toddler Camera are designed to be set up by a parent and used by young children. They do not collect personal information from children, have no ads, no in-app purchases, no chat and no links out for the child to follow. Settings, installs and updates are behind a parent PIN. In line with the UK Children's Code (Age Appropriate Design Code), the apps collect no data about children at all.</p>
 
 <h2 id="toddler-launcher">Toddler Launcher</h2>
-<p><strong>Stored on the device only:</strong> the list of allowed apps and their time limits, screen time and allowed hours, your child's name if you enter it, a wallpaper photo if you choose one, minutes used per app (for the usage report), and the parent PIN or pattern (kept as a scrambled hash, not as the PIN itself). You can save a backup of the settings to a file you choose; that file stays wherever you put it.</p>
+<p><strong>Stored on the device only:</strong> the list of allowed apps and their time limits, screen time and allowed hours, your child's name if you enter it, a wallpaper photo if you choose one, minutes used per app (for the usage report), and the parent PIN or pattern (kept as a scrambled hash, not as the PIN itself). You can save a backup of the settings (including the wallpaper photo, and the PIN or pattern as a scrambled hash; not the usage history) to a file you choose; that file stays wherever you put it.</p>
+<p><strong>Automatic backup.</strong> If you turn it on, you pick one backup file once through Android's file picker (for example on Google Drive, OneDrive or the device itself), and the app rewrites that one file a few seconds after the settings change. The app keeps permission to write to that file only. It does not sign in to any account itself; where the file goes from there is up to you and the service you chose, under that service's own privacy policy. You can change or stop this in Updates and backup.</p>
 <p><strong>Accessibility service (Toddler Guard).</strong> Toddler Launcher uses Android's Accessibility Service API so a parent can lock the device to the apps they have chosen. When switched on, it is told only which app has come to the front. If that app is not allowed it returns the child to the toddler screen, and if the notification shade is pulled down it closes it. It does not read the text or content of the screen, does not record keystrokes or anything typed, and does not store or send this information anywhere. A parent must switch it on in Android's accessibility settings, and can switch it off there at any time.</p>
 <p><strong>Permissions it uses and why:</strong></p>
 <div class="table-wrap"><table>
@@ -54,6 +55,7 @@
 
 <h2 id="toddler-parent">Toddler Parent</h2>
 <p>The companion app for the parent's phone. It stores the paired toddler devices and their shared keys on the phone. It uses the camera only to scan the toddler device's QR code, and Wi-Fi and network access only to find and talk directly to the toddler device as described above. It sends nothing to the developer or any server.</p>
+<p><strong>Backups and syncing.</strong> Each time it connects to a toddler device, the app keeps a copy of that device's settings (as described for Toddler Launcher, including the wallpaper photo) on the phone, up to ten per device, so you can restore them after a reset or copy them to another device. If you choose "Keep devices the same", the app copies the settings you tick between your paired toddler devices, directly over your own network, and keeps the newest of them on the phone. A copy is saved to a file only if you choose "Save a copy to a file", in the place you pick.</p>
 <p><strong>Update checks.</strong> Versions installed from GitHub check GitHub for a newer version (at most every six hours, and when you open the app's settings or parent area), and download it only if you choose to install it. This is an ordinary web request to GitHub, which, like any website, receives your device's IP address. No information about you or how you use the app is included. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>. Versions installed from Google Play do not do this; Google Play handles their updates.</p>
 
 <h2 id="toddler-doodle">Toddler Doodle</h2>
